@@ -1,0 +1,28 @@
+:root {
+  --visitor-bg: #0d0d14;
+  --visitor-surface: #16161f;
+  --visitor-surface-elevated: #1c1c28;
+  --visitor-border: rgba(255, 255, 255, 0.08);
+  --visitor-text: #e8e8ef;
+  --visitor-text-muted: #8b8b9e;
+  --visitor-accent: #00d4aa;
+  --visitor-accent-hover: #00f5c4;
+  --visitor-accent-muted: rgba(0, 212, 170, 0.15);
+  --visitor-header-bg: rgba(13, 13, 20, 0.85);
+  --visitor-card-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --visitor-font: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--visitor-font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--visitor-bg);
+  color: var(--visitor-text);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
